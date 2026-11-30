@@ -1,0 +1,35 @@
+# Local configuration and credentials
+config.h
+*.local
+*.secret
+*.secrets
+.env
+.env.*
+
+# Build output and generated files
+build/
+lwip-custom/
+out/
+cmake-build-*/
+*.elf
+*.elf.map
+*.bin
+*.uf2
+*.dis
+
+# Local editor and OS files
+.vscode/
+.idea/
+.vs/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
+# Scratch files and timestamped backups
+*.bak
+*.backup
+*_backup.*
+*.before-*
+*.pre-*
+*.20????????-????????.*
